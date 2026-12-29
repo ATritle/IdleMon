@@ -3,9 +3,9 @@ const {DatabaseSync}=require('node:sqlite'),{join,dirname}=require('node:path'),
 const {randomBytes,createHash}=require('node:crypto');
 // Reuse the original data directory for existing realms, including their snapshots.
 const base=process.env.LOCALAPPDATA||homedir();
-const previous=join(base,'IdleQuest','realm.sqlite');
+const previous=['IdleQuest','IdleQwest'].map(name=>join(base,name,'realm.sqlite')).find(path=>require('node:fs').existsSync(path));
 const defaultFile=process.env.REALM_DATA?join(process.env.REALM_DATA,'realm.sqlite'):
- require('node:fs').existsSync(previous)?previous:join(base,'IdleQwest','realm.sqlite');
+ previous||join(base,'IdleMon','realm.sqlite');
 const digest=s=>createHash('sha256').update(s).digest('hex');
 function setupInvites(db){
  db.exec('CREATE TABLE IF NOT EXISTS invites(hash TEXT PRIMARY KEY,expires INTEGER)');

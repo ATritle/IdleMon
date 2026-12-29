@@ -12,4 +12,9 @@ snapshots/
 *.pem
 *.key
 
+outputs/IdleMon.html
+
+# Keep old local file URLs available for existing browser saves
 outputs/IdleQwest.html
+outputs/IdleQwest3D.html
+Start-IdleQwest.cmd

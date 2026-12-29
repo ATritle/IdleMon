@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 196" width="960" height="196">
+<title>IdleMon</title>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0a101e"/><stop offset=".64" stop-color="#244051"/><stop offset="1" stop-color="#76605a"/></linearGradient>
+ <radialGradient id="ink"><stop stop-color="#080e19"/><stop offset=".8" stop-color="#090f18" stop-opacity=".5"/><stop offset="1" stop-color="#131927" stop-opacity="0"/></radialGradient>
+ <radialGradient id="ember"><stop stop-color="#ffba54" stop-opacity=".65"/><stop offset="1" stop-color="#ff640a" stop-opacity="0"/></radialGradient>
+ <path id="fir" d="M-3 0v-12h-21v-3h4v-6h5v-7h4v-6h-8v-4h4v-6h4v-6h4v-5h-6v-4h4v-7h4v-9h3v-10h4v10h3v9h4v7h4v4H7v5h4v6h4v6h4v4h-8v6h4v7h5v6h4v3H3V0z"/>
+ <g id="stars" fill="#ffe9b5"><path d="M24 18h2v3h-2zM145 47h2v2h-2zM242 31h2v2h-2zM66 40h3v2h-3zM194 60h3v2h-3zM120 23h2v3h-2zM276 64h3v3h-3zM195 15h3v2h-3zM99 65h3v3h-3zM313 19h2v2h-2z"/><path d="M171 26h2v4h4v2h-4v4h-2v-4h-4v-2h4z"/></g>
+ <g id="woods" shape-rendering="crispEdges">
+  <path fill="#253444" d="M0 58h32v10h12v5h14v11h22v10h14v-8h14v-7h17v-9h18v-7h11v-9h12v9h12v9h20v9h16v9h24v-5h14v-9h13v-5h14v11h15v9h22v10h20v90H0z"/>
+  <g fill="#172833"><use xlink:href="#fir" transform="translate(89 137) scale(.78)"/><use xlink:href="#fir" transform="translate(160 128) scale(.68)"/><use xlink:href="#fir" transform="translate(180 140) scale(.55)"/><use xlink:href="#fir" transform="translate(207 145) scale(.88)"/><use xlink:href="#fir" x="273" y="152"/></g>
+  <path fill="#101d27" d="M0 122h65v8h45v6h26v4h41v-4h31v9h36v-3h43v-8h81v62H0z"/>
+  <g fill="#0a141e"><use xlink:href="#fir" transform="translate(15 166) scale(1.84)"/><use xlink:href="#fir" transform="translate(68 174) scale(1.59)"/><use xlink:href="#fir" transform="translate(116 162) scale(1.07)"/><use xlink:href="#fir" transform="translate(254 184) scale(.96)"/></g>
+  <path fill="#0a111a" d="M0 135h41v9h35v15h43v5h44v6h50v-7h41v8h56v25H0z"/>
+  <g transform="translate(146 148)">
+   <circle fill="url(#ember)" r="52" cy="-18"/>
+   <path fill="#261e29" d="M-22 0h44v8h-4v7h-7v6H6v15H-6V21h-5v-6h-7V8h-4z"/>
+   <path fill="#ab6138" d="M-20 1h40v4h-40zM-12 12h24v3h-24z"/>
+   <path fill="#e15e22" d="M-14 0v-15h4v-10h4v7h4v-12h4v-14h3v9h4v17h4v-5h3v18h-4V0z"/>
+   <path fill="#ffb432" d="M-10 0v-12h4v4h4v-11h4v-9h3v12h4v9h2v7z"/>
+   <path fill="#fff0a1" d="M-6 0v-5h4v-7h3v-5h2v9h4v8zM-16-36h3v4h-3zM14-54h3v3h-3zM-5-65h2v3h-2z"/>
+  </g>
+ </g>
+</defs>
+<path fill="url(#sky)" d="M0 0h960v196H0z"/>
+<use xlink:href="#stars"/><use xlink:href="#stars" x="334"/><use xlink:href="#stars" x="648" y="10"/>
+<use xlink:href="#woods"/><use xlink:href="#woods" transform="translate(960) scale(-1 1)"/>
+<path fill="#101d27" d="M332 134h296v62H332z"/>
+<ellipse cx="480" cy="104" rx="330" ry="230" fill="url(#ink)"/>
+<path d="M0 196v-17h291v-6h378v6h291v17z" fill="#0a111a"/>
+<g transform="translate(255 46) scale(3)" shape-rendering="crispEdges">
+<g id="side">
+<path fill="#100f1b" d="M1 1h4v2h3v2h3v2h3V5h3V2h3v32h-5v-2h-4v-2H8v-2H5v-3H3v-4H1v-6h3v-3H3V9H1z"/>
+<path fill="#ba642e" d="M3 3h2v2h3v2h3v2h3v4H9v-1H6V9H4V7H3z"/>
+<path fill="#ffba49" d="M3 3h2v2h3v2h3v3H8V9H6V7H4V6H3z"/>
+<path fill="#fff2ae" d="M3 3h2v2h2v2H5V6H3z"/>
+<path fill="#135263" d="M5 13h5v-2h4V9h6v22h-5v-2h-4v-2H8v-3H6v-4H4v-3H3v-1h2z"/>
+<path fill="#279592" d="M6 13h6v-2h3V8h3v7h2v9h-7v-2H7v-4H4v-2h2z"/>
+<path fill="#81e4c8" d="M6 13h6v-2h3V8h2v4h-2v2h-4v1H6z"/>
+<path fill="#142037" d="M6 16h5v1h3v1h3v2h3v9h-5v-2h-4v-2H8v-3H6z"/>
+<path fill="#e07630" d="M8 18h3v1h3v1h1v4h-4v-1H9v-2H8z"/>
+<path fill="#ffdb69" d="M8 18h3v1h3v2h1v1h-4v-1H9v-1H8z"/>
+<path fill="#fff9c7" d="M9 18h2v2H9z"/>
+<path fill="#54b2ac" d="M4 21h2v2h2v2h3v2H8v-1H6v-2H4z"/>
+<path fill="#d8eee0" d="M12 25h2v1h2v2h-2v-1h-2z"/>
+</g>
+<use xlink:href="#side" transform="translate(38 0) scale(-1 1)"/>
+<path fill="#142037" d="M16 7h2V4h2v3h2v6h-2v3h-2v-3h-2z"/>
+<path fill="#ffe695" d="M18 6h2v2h1v3h-1v2h-2v-2h-1V8h1z"/>
+<path fill="#fff" d="M18 7h2v2h-2z"/>
+<path fill="#75debf" d="M17 16h4v2h-1v2h-2v-2h-1z"/>
+<path fill="#51a6a4" d="M17 24h4v1h-1v1h-2v-1h-1z"/>
+<path fill="#f3ac48" d="M16 29h6v1h-2v2h-2v-2h-2z"/>
+
+</g>
+<g font-family="Georgia,DejaVu Serif,serif" font-weight="bold" font-size="78" letter-spacing="-4" textLength="306">
+<text x="386" y="127" textLength="306" lengthAdjust="spacingAndGlyphs" fill="#070c11">IdleMon</text>
+<text x="386" y="123" textLength="306" lengthAdjust="spacingAndGlyphs" fill="#fff0d2">Idle<tspan fill="#ffc471">Mon</tspan></text>
+</g>
+<path fill="#e2ac68" d="M370 155h94v2h-94zM496 155h94v2h-94zM480 150l6 6-6 6-6-6z"/>
+</svg>

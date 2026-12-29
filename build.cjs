@@ -9,4 +9,4 @@ const tokens={crest:require('./brand.cjs').crest,
  scripts:['model','stage','app','community'].map(k=>read(k+'.js')).join('\n')
 };
 fs.mkdirSync('outputs',{recursive:true});
-fs.writeFileSync('outputs/IdleQwest.html',read('game.html').replace(/@@(\w+)@@/g,(_,k)=>tokens[k]));
+fs.writeFileSync('outputs/IdleMon.html',read('game.html').replace(/@@(\w+)@@/g,(_,k)=>tokens[k]));

@@ -196,7 +196,7 @@ document.addEventListener('click',e=>{
  if(op==='guide'||op==='rename')return openPage(op);
  if(op==='import'){$('restore').click();return}
  if(op==='export'){
-  const a=document.createElement('a');a.download='idle-qwest-save.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);return
+  const a=document.createElement('a');a.download='idlemon-save.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);return
  }
  if(op==='sound'){$('sound').click();drawPanel();return}
  if(op==='motion')S.reduced=!S.reduced;
@@ -252,7 +252,7 @@ panel.addEventListener('change',async e=>{
   migrateXP(v);restoreGear(v);loadProgress(v);loadTools(v);lifeInit(v);loadIdle(v);loadQueue(v);
   tab=category(current());
   world.reset();world.dress();catchUp();record('Save loaded','Download');save();paint();mod.close();toast('Adventure restored')
- }catch{alert('This file is not a valid Idle Qwest save. Your adventure is unchanged.')}
+ }catch{alert('This file is not a valid IdleMon save. Your adventure is unchanged.')}
 });
 
 
