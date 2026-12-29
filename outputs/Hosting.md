@@ -1,4 +1,4 @@
-# Host an invite-only Idle Qwest beta
+# Host an invite-only IdleMon beta
 
 The package contains one Node.js 24 game server, a SQLite volume and a Caddy reverse proxy. No player accounts, invitations, passwords or databases are included. This is configured for one small private realm. Use a fresh deployment for the beta.
 
@@ -8,10 +8,10 @@ Read [Beta administration](Administration.md) before inviting testers. A fresh s
 
 Use a Linux host with persistent storage, Docker Engine and Docker Compose v2. Point a DNS name you own at the server. Allow inbound TCP ports 80 and 443. Keep the app port 4174 and the database private. Restrict administrative access to trusted operators. Caddy uses the hostname to request a certificate and redirect HTTP to HTTPS. See [Caddy automatic HTTPS](https://caddyserver.com/docs/automatic-https) and [reverse proxy setup](https://caddyserver.com/docs/quick-starts/reverse-proxy).
 
-Extract **IdleQwest-Beta.zip** on that host. From the directory containing **compose.yaml**, create **.env** with the real hostname, without a scheme, path or trailing slash. Replace the example below.
+Extract **IdleMon-Beta.zip** on that host. From the directory containing **compose.yaml**, create **.env** with the real hostname, without a scheme, path or trailing slash. Replace the example below.
 
 ```ini
-DOMAIN=qwest.example.org
+DOMAIN=idlemon.example.org
 OPEN_HUNT_LEVEL=50
 ```
 
@@ -24,7 +24,7 @@ docker compose config --quiet
 docker compose up -d --build
 docker compose ps
 docker compose logs --tail 60 realm gateway
-curl -fsS https://qwest.example.org/health
+curl -fsS https://idlemon.example.org/health
 ```
 
 Use your real hostname in the health check. Expect `{"ok":true}`, a healthy realm container and a valid HTTPS certificate. The package runs the game as a non-root user with a read-only application directory and a writable data volume. Access the site only through the gateway. Keep the configured public Host and Origin identical.

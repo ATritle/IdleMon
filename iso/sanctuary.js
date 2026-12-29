@@ -107,10 +107,10 @@ function sanctuaryPanel(){
    (busy?action('Bench','den-bench',k):action(denPicker===k?'Close':'Assign','den-pick',k,crew.length>=denLimit))+'</div>'+
    (denPicker===k&&!busy?denOptions(k):'')+'</article>'
  }).join('');
- return stage+'<div class="denHead"><b>Work stations · '+crew.length+' / '+denLimit+'</b>'+action('Wild Idlemon','den-guide')+'</div>'+
+ return stage+'<div class="denHead"><b>Work stations · '+crew.length+' / '+denLimit+'</b>'+action('Wild IdleMon','den-guide')+'</div>'+
   '<p class="wildNote">Workers earn their own XP for up to 24 hours, even offline. They use no trainer energy. Collect sends items to Inventory. Recall also refunds unused ingredients.</p>'+
   (crew.length?'<div class="denShifts">'+crew.map(denShift).join('')+'</div>':'')+
-  '<div class="denHead"><b>Available Idlemon</b></div>'+(list||'<p class="wildNote">'+(crew.length?'All caught Idlemon are working.':'Save a trainer and try mining Copper Ore to catch a Barbtail. Bench your buddy to assign it here.')+'</p>')
+  '<div class="denHead"><b>Available IdleMon</b></div>'+(list||'<p class="wildNote">'+(crew.length?'All caught IdleMon are working.':'Save a trainer and try mining Copper Ore to catch a Barbtail. Bench your buddy to assign it here.')+'</p>')
 }
 async function denClick(op,k){
  if(op==='den-open')return openPage('den');

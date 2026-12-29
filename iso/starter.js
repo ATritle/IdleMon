@@ -6,7 +6,7 @@ function starterPanel(){
   '<div class="teamRow"><strong>Trainer</strong><div class="dyes">'+teamHues.map((label,i)=>'<button type="button" title="'+label+'" aria-label="'+label+'" data-pick="coat" data-index="'+i+'" style="background:#'+coatColors[i]+'"></button>').join('')+'</div></div>'+
   cards('trainer',trainerNames)+
   '<div class="teamRow skillPick">Training '+['Magic','Melee','Ranged'].map((name,i)=>'<label><input name="primary" type="radio" value="'+i+'" '+(draft.primary===i?'checked ':'')+(S.battle?'disabled':'')+'>'+name+'</label>').join('')+'</div>'+
-  '<small>Catch your first Idlemon by working or hunting. Your collection stays with you when you change trainer.</small>'+
+  '<small>Catch your first IdleMon by working or hunting. Your collection stays with you when you change trainer.</small>'+
   '<button class="btn save">'+(S.look.chosen?'Save trainer':'Start exploring')+'</button></form>'
 }
 function drawTeamCanvas(c,k,i,coat,d){

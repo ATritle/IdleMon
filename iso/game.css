@@ -620,3 +620,4 @@ dialog.planner{width:min(730px,96vw)}
 .denShift .denTop{flex-wrap:wrap;gap:5px}.denShift .denTop>div{min-width:120px}.denShift .denTop span{font-size:12px}
 .denShift .denTop>.art{width:35px;height:35px}.denShift{display:flex;flex-direction:column;justify-content:space-between}
 @media(min-width:710px){.denShifts:has(:nth-child(3)) .denShift .denTop span{flex-basis:100%;margin-left:40px}}
+.brand img{image-rendering:pixelated;filter:drop-shadow(0 2px 2px #080911)}

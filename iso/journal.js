@@ -286,11 +286,11 @@ function returnPanel(r,live){
  out+='<div class="jTotals">'+bookMetric('+'+fmt(r.xp),'XP earned')+(r.gold?bookMetric('+'+fmt(r.gold),'Gold'):bookMetric(fmt(Object.values(r.gains).reduce((a,n)=>a+n,0)),'Items earned'))+bookMetric(fmt(r.cycles),'Cycles')+(r.kills?bookMetric(fmt(r.kills),'Enemies slain'):bookMetric(fmt(r.bonus),'Double Ups'))+'</div>';
  if(r.den)out+='<div class="jLevels"><b>Sanctuary · +'+fmt(r.den)+' items ready to collect</b></div>';
  if(r.encounters||Object.keys(r.fieldXP||{}).length){
-  out+='<div class="jLevels"><b>Wild Idlemon · '+fmt(r.encounters)+' encounters</b>'+
+  out+='<div class="jLevels"><b>Wild IdleMon · '+fmt(r.encounters)+' encounters</b>'+
    Object.keys(r.catches||{}).map(k=>'<span class="green">Caught '+wildName(k)+'</span>').join('')+
    Object.entries(r.fieldXP||{}).map(([k,n])=>'<span>'+wildName(k)+' +'+fmt(n)+' XP</span>').join('')+'</div>'
  }
- if(r.buddyItems)out+='<div class="jLevels">Idlemon finds <b>+'+fmt(r.buddyItems)+'</b></div>';
+ if(r.buddyItems)out+='<div class="jLevels">IdleMon finds <b>+'+fmt(r.buddyItems)+'</b></div>';
  if(levels.length)out+=bookHeading('Level ups',levels.length+' advanced')+'<div class="jLevels">'+levels.map(k=>'<span>'+k+' <b>'+r.before[k]+' → '+r.levels[k]+'</b></span>').join('')+'</div>';
  out+=trainingHighlights(r);
  if(ach.length)out+='<div class="jAwards">'+icon('Trophy')+'<div><b>'+ach.length+' achievement'+(ach.length===1?'':'s')+' earned</b><small>'+ach.slice(0,6).map(questName).join(' · ')+(ach.length>6?' · +'+(ach.length-6)+' more':'')+'</small></div>'+action('View','j-tab','achievements')+'</div>';

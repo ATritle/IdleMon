@@ -126,7 +126,7 @@ function openPage(id){
  if(id==='journal'){bookTab=S.journal.unread?'reports':unclaimed().length?'achievements':'collection';resetBookView()}
  if(id==='offline'||id==='journal'&&bookTab==='reports'){if(account&&id==='journal'&&S.journal.unread)order('read');S.journal.unread=false;reportIndex=0;updateJournalBadge()}
  mod.classList.toggle('armory',id==='kit');mod.classList.toggle('planner',id==='lesson'||id==='risk'||id==='queue'||id==='skills'||id==='recipes'||id==='supplies');if(id==='kit'){equipmentTab=S.finds.length?'bag':'worn';dropLevel=foeStats[S.task]?.level||trained();forgeTier=patterns.findLastIndex((r,i)=>rank(S.fields.Smithing)>=forgeLevel(i))}if(id==='rename'){draft={...S.look};over={...S.overlay}}mod.classList.toggle('creator',id==='rename');page=id;if(id==='map'){region=world.region();mapRanks={}}mod.classList.toggle('chart',id==='map');nav();
- const [im,text]=titles[id]||({lesson:['Compass','First expedition'],risk:['Shield','Hunt preview'],pack:['Backpack','Bag'],recipes:['Hammer','Crafting'],supplies:['ListChecks','Supply plan'],map:['Compass','Travel map'],guide:['BookOpen','How to play'],options:['Settings','Settings'],kit:['Shield','Equipment'],wild:['BookOpen','Wild Idlemon'],den:['Flame','Sanctuary'],rename:['Pencil','Trainer'],offline:['Hourglass','Welcome back']})[id];
+ const [im,text]=titles[id]||({lesson:['Compass','First expedition'],risk:['Shield','Hunt preview'],pack:['Backpack','Bag'],recipes:['Hammer','Crafting'],supplies:['ListChecks','Supply plan'],map:['Compass','Travel map'],guide:['BookOpen','How to play'],options:['Settings','Settings'],kit:['Shield','Equipment'],wild:['BookOpen','Wild IdleMon'],den:['Flame','Sanctuary'],rename:['Pencil','Trainer'],offline:['Hourglass','Welcome back']})[id];
  $('modtitle').innerHTML=icon(im)+text;drawPanel();mod.showModal();mod.scrollTop=0
 }
 $('close').onclick=()=>mod.close();mod.onclose=()=>{if(mod.open)return;page='play';nav()};
@@ -203,7 +203,7 @@ document.addEventListener('click',e=>{
  if(op==='guide'||op==='rename')return openPage(op);
  if(op==='import'){$('restore').click();return}
  if(op==='export'){
-  const a=document.createElement('a');a.download='idle-qwest-save.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);return
+  const a=document.createElement('a');a.download='idlemon-save.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);return
  }
  if(op==='sound'){$('sound').click();drawPanel();return}
  if(op==='motion')S.reduced=!S.reduced;
@@ -259,7 +259,7 @@ panel.addEventListener('change',async e=>{
   migrateXP(v);restoreGear(v);loadProgress(v);loadTools(v);lifeInit(v);loadIdle(v);loadQueue(v);
   tab=category(current());
   world.reset();world.dress();catchUp();record('Save loaded','Download');save();paint();mod.close();toast('Adventure restored')
- }catch{alert('This file is not a valid Idle Qwest save. Your adventure is unchanged.')}
+ }catch{alert('This file is not a valid IdleMon save. Your adventure is unchanged.')}
 });
 
 

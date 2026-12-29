@@ -14,7 +14,7 @@ const audioBank='const ambienceClips='+JSON.stringify(ambience)+';\n'+'const fol
 const values={crest:require('./brand.cjs').crest,style:read('game.css'),icons:src('icons.json'),tiles:'data:image/png;base64,'+fs.readFileSync('src/art/icons.png').toString('base64'),three:'!'+lib.slice(lib.indexOf('/**')),licenses:src('license.txt')+'\n'+src('icon-license.txt'),scripts:'let world;\n'+modules('model network lootart rules content idle progression resources alchemy armory hunts rewards tools balance relics pack queue journal equipment materialArt app atlas editor starter fieldguide sanctuary planner routes')+'\nfunction crypt(){\n'+audioBank+engine+'\n}\n'+modules('community')};
 new Function(values.scripts.replaceAll('@@',''));
 fs.mkdirSync('outputs',{recursive:true});
-fs.writeFileSync('outputs/IdleQwest3D.html',read('game.html').replace(/@@(\w+)@@/g,(_,k)=>values[k]));
+fs.writeFileSync('outputs/IdleMon3D.html',read('game.html').replace(/@@(\w+)@@/g,(_,k)=>values[k]));
 
 
 

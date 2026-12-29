@@ -1,7 +1,7 @@
 // Exercise actual game actions with a disposable Chrome profile. Observe calls to
 // the native Web Audio buffer source and keep its original playback behavior.
 const assert=require('node:assert/strict'),{chromium}=require('playwright');
-const url=require('node:url').pathToFileURL(require('node:path').resolve('outputs/IdleQwest3D.html')).href;
+const url=require('node:url').pathToFileURL(require('node:path').resolve('outputs/IdleMon3D.html')).href;
 const offsets=Object.fromEntries(Object.entries(require('../iso/audio/cues.json')).flatMap(([key,variants])=>variants.map(([offset])=>[offset,key])));
 (async()=>{
  const browser=await chromium.launch({channel:'chrome'});

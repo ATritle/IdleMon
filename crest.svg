@@ -1,17 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 34" shape-rendering="crispEdges">
-<title>Idle Qwest</title>
-<!-- A gilded heater shield with a silver Q and a sword for its tail. -->
-<path fill="#100f19" d="M3 4h6V3h6V1h8v2h6v1h6v15h-2v4h-3v3h-3v3h-4v3h-3v2h-2v-2h-4v-3h-4v-3H7v-3H5v-4H3z"/>
-<path fill="#b46934" d="M4 5h6V4h5V2h8v2h5v1h6v14h-2v4h-3v3h-3v2h-4v3h-2v1h-2v-1h-3v-2h-4v-3H8v-3H6v-4H4z"/>
-<path fill="#f6bb5d" d="M4 5h6V4h5V2h8v2h5v1h6v12h-2v4h-3v3h-3v2h-4v2h-2v2h-2v-1h-3v-2h-4v-3H8v-3H6v-4H4z"/>
-<path fill="#ffebb2" d="M4 5h6V4h5V2h7v2h-6v2h-5v1H6v9H4z"/>
-<path fill="#571c2b" d="M7 8h5V6h5V5h4v1h5v2h5v10h-2v3h-3v3h-3v2h-3v2h-2v-1h-2v-2h-3v-2h-3v-3H8v-3H7z"/>
-<path fill="#a83030" d="M8 9h5V7h5V6h1v20h-2v-2h-3v-2h-3v-3H9v-3H8z"/>
-<path fill="#762037" d="M20 7h5v2h5v8h-2v3h-3v3h-3v2h-2z"/>
-<path fill="#351729" d="M14 10h9v2h3v9h-3v2h-9v-2h-3v-9h3z"/>
-<path fill="#fff4cf" fill-rule="evenodd" d="M14 8h9v2h3v10h-3v2h-9v-2h-3V10h3zm1 3v8h7v-8z"/>
-<path fill="#a4b4c2" d="M11 16h4v3h7v-2h4v3h-3v2h-9v-2h-3z"/>
-<path fill="#281627" d="M18 14h4v2h2v2h2v2h2v-2h3v4h-2v2h2v2h2v3h-4v-2h-2v-2h-2v2h-3v-3h2v-2h-2v-2h-2v-2h-2z"/>
-<path fill="#e0eafb" d="M19 15h2v2h2v2h2v2h2v2h-2v-1h-2v-2h-2v-2h-2z"/>
-<path fill="#ffcf70" d="M28 19h2v2h-2v2h-2v2h-3v-1h2v-2h2v-2h1zm0 5h2v2h2v2h-3v-2h-1z"/>
+<title>IdleMon</title>
+<!-- A horned little forest guardian with a moonstone between its ears. -->
+<g id="side">
+<path fill="#100f1b" d="M1 1h4v2h3v2h3v2h3V5h3V2h3v32h-5v-2h-4v-2H8v-2H5v-3H3v-4H1v-6h3v-3H3V9H1z"/>
+<path fill="#ba642e" d="M3 3h2v2h3v2h3v2h3v4H9v-1H6V9H4V7H3z"/>
+<path fill="#ffba49" d="M3 3h2v2h3v2h3v3H8V9H6V7H4V6H3z"/>
+<path fill="#fff2ae" d="M3 3h2v2h2v2H5V6H3z"/>
+<path fill="#135263" d="M5 13h5v-2h4V9h6v22h-5v-2h-4v-2H8v-3H6v-4H4v-3H3v-1h2z"/>
+<path fill="#279592" d="M6 13h6v-2h3V8h3v7h2v9h-7v-2H7v-4H4v-2h2z"/>
+<path fill="#81e4c8" d="M6 13h6v-2h3V8h2v4h-2v2h-4v1H6z"/>
+<path fill="#142037" d="M6 16h5v1h3v1h3v2h3v9h-5v-2h-4v-2H8v-3H6z"/>
+<path fill="#e07630" d="M8 18h3v1h3v1h1v4h-4v-1H9v-2H8z"/>
+<path fill="#ffdb69" d="M8 18h3v1h3v2h1v1h-4v-1H9v-1H8z"/>
+<path fill="#fff9c7" d="M9 18h2v2H9z"/>
+<path fill="#54b2ac" d="M4 21h2v2h2v2h3v2H8v-1H6v-2H4z"/>
+<path fill="#d8eee0" d="M12 25h2v1h2v2h-2v-1h-2z"/>
+</g>
+<use href="#side" transform="translate(38 0) scale(-1 1)"/>
+<path fill="#142037" d="M16 7h2V4h2v3h2v6h-2v3h-2v-3h-2z"/>
+<path fill="#ffe695" d="M18 6h2v2h1v3h-1v2h-2v-2h-1V8h1z"/>
+<path fill="#fff" d="M18 7h2v2h-2z"/>
+<path fill="#75debf" d="M17 16h4v2h-1v2h-2v-2h-1z"/>
+<path fill="#51a6a4" d="M17 24h4v1h-1v1h-2v-1h-1z"/>
+<path fill="#f3ac48" d="M16 29h6v1h-2v2h-2v-2h-2z"/>
 </svg>

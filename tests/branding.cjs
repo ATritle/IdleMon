@@ -13,10 +13,10 @@ const server=require('../realm.cjs').createRealm({file,automatic:false});
   const p=await b.newPage(),errors=[];
   p.on('pageerror',e=>errors.push(e.message));
   p.setDefaultTimeout(12000);
-  for(const url of [base,base+'/admin',...['IdleQwest3D','IdleQwest'].map(k=>pathToFileURL(path.resolve('outputs',k+'.html')).href)]){
+  for(const url of [base,base+'/admin',...['IdleMon3D','IdleMon'].map(k=>pathToFileURL(path.resolve('outputs',k+'.html')).href)]){
    await p.goto(url);
-   assert.match(await p.title(),/^Idle Qwest · /);
-   assert.equal(await p.locator('.brand').evaluate(node=>node.textContent.trim().startsWith('Idle Qwest')),true);
+   assert.match(await p.title(),/^IdleMon · /);
+   assert.equal(await p.locator('.brand').evaluate(node=>node.textContent.trim().startsWith('IdleMon')),true);
    assert(await p.locator('.brand img').evaluate(img=>img.complete&&img.naturalWidth>0));
    assert.match(await p.locator('link[rel=icon]').getAttribute('href'),/^data:image\/svg\+xml/);
    for(const width of [1440,1024,390,360]){

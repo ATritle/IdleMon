@@ -1,3 +1,4 @@
+# Keep the existing project ID so existing volumes stay attached.
 name: idle-qwest
 services:
   realm:

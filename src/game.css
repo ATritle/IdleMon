@@ -31,3 +31,4 @@ dialog{padding:0;color:var(--white);width:min(530px,95%);max-height:88dvh;border
 @media(max-width:900px){.message{min-height:155px}.message .muted{line-height:1.3}.message h3{font-size:16px}.message small{font-size:10px}.guild-row{gap:4px}.guild-row button{padding-inline:4px}}
 @media(max-width:380px){#rewards{gap:3px}.sub{gap:8px}.card>.art{width:34px;height:34px}.tabs{gap:9px}.portrait{height:50px;width:50px}.message{padding:11px}}
 @media(prefers-reduced-motion:reduce){.eq i{animation:none}}
+.brand img{image-rendering:pixelated;filter:drop-shadow(0 2px 2px #080911)}

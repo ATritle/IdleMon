@@ -1,10 +1,10 @@
-# Idle Qwest · Beta 0.9.0
+# IdleMon · Beta 0.9.1
 
 ![Dashboard with a test account](Dashboard.jpg)
 
 ## Get in
 
-On Windows start the realm with **Start-IdleQwest.cmd**. Open **Open-Admin.cmd** in the same folder. It opens [the local dashboard](http://127.0.0.1:4174/admin) and prints a private code in the terminal. Paste it into the operator form. Close the terminal when finished.
+On Windows start the realm with **Start-IdleMon.cmd**. Open **Open-Admin.cmd** in the same folder. It opens [the local dashboard](http://127.0.0.1:4174/admin) and prints a private code in the terminal. Paste it into the operator form. Close the terminal when finished.
 
 With Node 24 run `node admin.cjs` on the same host using the same data directory as the server. For the hosted Docker installation run this from the deployment folder.
 

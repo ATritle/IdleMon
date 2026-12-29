@@ -143,7 +143,7 @@ function combatOdds(id,time){
 }
 
 
-// Only the equipped, collected Idlemon assists in combat.
+// Only the equipped, collected IdleMon assists in combat.
 const buddyBase=l=>base(l)/5;
 function elementalStrike(t,b,hit,cue){
  const k=activeWild();

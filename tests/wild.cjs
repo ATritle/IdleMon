@@ -1,6 +1,6 @@
 // Inspect the field encounter, automatic capture and party controls in Chrome.
 const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=require('node:fs');
-const url=require('node:url').pathToFileURL(require('node:path').resolve('outputs/IdleQwest3D.html')).href;
+const url=require('node:url').pathToFileURL(require('node:path').resolve('outputs/IdleMon3D.html')).href;
 (async()=>{
  const browser=await chromium.launch({channel:'chrome'});
  try{

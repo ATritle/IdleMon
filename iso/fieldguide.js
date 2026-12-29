@@ -19,17 +19,17 @@ function wildScene(){
 }
 function wildBadge(){
  const b=$('wildBadge'),k=activeWild(),scene=wildScene(),n=wildCount(),show=scene?.k||k;
- const label=scene?'Wild '+wildName(scene.k):k?wildName(k)+' · Lv '+wildRank(k):'Wild Idlemon';
+ const label=scene?'Wild '+wildName(scene.k):k?wildName(k)+' · Lv '+wildRank(k):'Wild IdleMon';
  const tag=label+n;if(b.dataset.tag===tag)return;
- b.dataset.tag=tag;b.title='Wild Idlemon · View collection & change field partner';
+ b.dataset.tag=tag;b.title='Wild IdleMon · View collection & change field partner';
  b.innerHTML=(show?art(jobs[wildDex[show][0]].img):icon('BookOpen'))+'<b>'+label+'</b><span>'+n+' / '+wildKeys.length+' ›</span>';
  b.classList.toggle('scouting',!!scene)
 }
 function wildPanel(){
  const ally=activeWild(),n=wildCount(),ready=S.look.chosen&&!S.look.classic;
- const intro=!ready?'Save your trainer to begin catching wild Idlemon.':!n?
- 'Your first catch joins your team automatically. Start a task below or hunt its wild Idlemon.':
- 'Bring one buddy to earn XP, add charged damage and find extra supplies. Other Idlemon can work in the Sanctuary.';
+ const intro=!ready?'Save your trainer to begin catching wild IdleMon.':!n?
+ 'Your first catch joins your team automatically. Start a task below or hunt its wild IdleMon.':
+ 'Bring one buddy to earn XP, add charged damage and find extra supplies. Other IdleMon can work in the Sanctuary.';
  const head='<div class="wildIntro"><span class="wildTotal">'+n+' / '+wildKeys.length+'</span><div><b>'+(ally?'Buddy · '+wildName(ally):'Field guide')+'</b><p>'+intro+'</p></div>'+(!ready?action('Trainer','rename'):'')+'</div>';
  const tabs='<div class="switch wildTabs">'+[['all','All'],['caught','Caught · '+n],['missing','Uncaught · '+(wildKeys.length-n)]].map(([k,title])=>'<button data-op="wild-filter" data-key="'+k+'" aria-pressed="'+(wildFilter===k)+'">'+title+'</button>').join('')+'</div>';
  const rows=wildKeys.filter(k=>wildFilter==='all'||S.wild.book[k].caught===(wildFilter==='caught'));

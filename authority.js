@@ -219,7 +219,7 @@ function command(p,c,now){
  }
  requireAction(!S.rebirth||op==='read','Respawn first.');
  if(['den-send','den-recall','den-collect'].includes(op))requireAction(sanctuaryAction(op,k,now),'Check your worker, unlocked jobs and inventory.');
- else if(op==='partner')requireAction(chooseWild(k),'Catch that Idlemon first.');
+ else if(op==='partner')requireAction(chooseWild(k),'Catch that IdleMon first.');
  else if(op==='plan')setPlan(c.rows);
  else if(op==='routes'){
   requireAction(Array.isArray(c.routes)&&c.routes.length<=12);
